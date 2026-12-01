@@ -31,7 +31,7 @@ Total: **11,288** lines of code across **42** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.0` (2026-09-16)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-01
 - **Assets in release**: 19
 
 ## Popularity
@@ -40,18 +40,18 @@ Total: **11,288** lines of code across **42** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 3 · **Merged PRs**: 47 · **Open PRs**: 2 · **Closed issues**: 3 · **Open issues**: 11 · **Commits**: 261
+- **Releases**: 3 · **Merged PRs**: 47 · **Open PRs**: 2 · **Closed issues**: 3 · **Open issues**: 11 · **Commits**: 262
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 10 | 0 | 0 | 0 | 18 |
-| last60d | 2026-10-01 | 0 | 16 | 0 | 0 | 0 | 31 |
-| 90d | 2026-09-01 | 1 | 24 | 0 | 0 | 0 | 42 |
-| last180d | 2026-06-03 | 2 | 38 | 0 | 0 | 1 | 70 |
-| 360d | 2025-12-05 | 2 | 38 | 1 | 2 | 3 | 70 |
-| last720d | 2024-12-10 | 3 | 47 | 2 | 3 | 11 | 261 |
+| 30d | 2026-11-01 | 0 | 10 | 0 | 0 | 0 | 19 |
+| last60d | 2026-10-02 | 0 | 16 | 0 | 0 | 0 | 32 |
+| 90d | 2026-09-02 | 1 | 24 | 0 | 0 | 0 | 43 |
+| last180d | 2026-06-04 | 2 | 38 | 0 | 0 | 1 | 71 |
+| 360d | 2025-12-06 | 2 | 38 | 1 | 2 | 3 | 71 |
+| last720d | 2024-12-11 | 3 | 47 | 2 | 3 | 11 | 262 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for parqeye lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:56:45Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:53:32Z._
