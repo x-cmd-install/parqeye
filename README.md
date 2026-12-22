@@ -46,12 +46,12 @@ Total: **11,288** lines of code across **42** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 3 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-22 | 0 | 15 | 0 | 0 | 0 | 26 |
-| 90d | 2026-09-22 | 0 | 16 | 0 | 0 | 0 | 32 |
-| last180d | 2026-06-24 | 2 | 38 | 0 | 0 | 1 | 71 |
-| 360d | 2025-12-26 | 2 | 38 | 1 | 2 | 3 | 71 |
-| last720d | 2024-12-31 | 3 | 47 | 2 | 3 | 11 | 262 |
+| 30d | 2026-11-22 | 0 | 3 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-23 | 0 | 15 | 0 | 0 | 0 | 26 |
+| 90d | 2026-09-23 | 0 | 16 | 0 | 0 | 0 | 32 |
+| last180d | 2026-06-25 | 2 | 38 | 0 | 0 | 1 | 71 |
+| 360d | 2025-12-27 | 2 | 38 | 1 | 2 | 3 | 71 |
+| last720d | 2025-01-01 | 3 | 47 | 2 | 3 | 11 | 262 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for parqeye lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:08:58Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:35:20Z._
