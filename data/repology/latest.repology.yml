@@ -63,3 +63,27 @@
     - MIT
   categories:
     - extra/tool
+- repo: vaur
+  srcname: parqeye
+  binname: parqeye
+  visiblename: parqeye
+  version: 0.2.0
+  origversion: 0.2.0-2
+  status: newest
+  summary: Peek inside Parquet files right from your terminal
+  maintainers:
+    - bbj@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: parqeye-bin
+  binname: parqeye-bin
+  visiblename: parqeye-bin
+  version: 0.2.0
+  origversion: 0.2.0-2
+  status: newest
+  summary: Peek inside Parquet files right from your terminal
+  maintainers:
+    - bbj@aur
+  licenses:
+    - MIT
